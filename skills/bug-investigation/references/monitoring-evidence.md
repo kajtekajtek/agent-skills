@@ -33,7 +33,7 @@ group holds more than one bug:
   with a well-formed id that simply doesn't exist).
 - A subset confined to one release or one entity while the rest is spread evenly.
 
-If the group splits, say so in the investigation file and treat each split as its
+If the group splits, say so in the report and treat each split as its
 own hypothesis — a fix aimed at the dominant family will leave the others live.
 
 ## Bugsnag specifics

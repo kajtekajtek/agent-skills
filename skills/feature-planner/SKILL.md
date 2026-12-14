@@ -1,6 +1,6 @@
 ---
 name: feature-planner
-description: Turns a Jira issue key or free-form feature/refactor description into a single markdown plan file (task scope, current state, high-level implementation steps, references). Use when the user wants a plan for building a feature or doing a refactor — an implementation outline, ticket breakdown, or plan file from a Jira ticket or feature description. For bugs, spikes, or tech discoveries that need investigation first, use investigation-planner instead.
+description: Turns a Jira issue key or free-form feature/refactor description into a single markdown plan file (task scope, current state, high-level implementation steps, references). Use when the user wants a plan for building a feature or doing a refactor — an implementation outline, ticket breakdown, or plan file from a Jira ticket or feature description. For bugs whose cause is unknown, use bug-investigation instead; for exploring a design that isn't chosen yet, use superpowers:brainstorming.
 ---
 
 # Feature planner
@@ -11,7 +11,7 @@ description: Turns a Jira issue key or free-form feature/refactor description in
 - User provides a **Jira key** (e.g. `PLAT-440`) or describes the feature/refactor without a ticket.
 - User asks for a **plan**, **scope**, **implementation outline**, or a **markdown file** to understand work before coding.
 
-For **bugs, spikes, or technical discoveries** — where the root cause or feasibility is unknown and must be investigated before any implementation can be planned — use **investigation-planner** instead.
+For **bugs** whose root cause is unknown and must be investigated first, use **bug-investigation** instead. For **exploring a new design** or comparing approaches before one is chosen, use **superpowers:brainstorming**.
 
 ## Workflow
 
